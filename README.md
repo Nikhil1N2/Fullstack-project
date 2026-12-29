@@ -15,7 +15,7 @@ Node.js, Express, and Vite.
 
 Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git remote add origin https://github.com/Nikhil1N2/Fullstack-project.git
 
 Navigate to the project:
 
