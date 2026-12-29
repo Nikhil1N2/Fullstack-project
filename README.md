@@ -1,5 +1,5 @@
 
-# Full Stack Starter Project
+# Full Stack  Project
 
 A beginner-friendly full-stack project using React,
 Node.js, Express, and Vite.
